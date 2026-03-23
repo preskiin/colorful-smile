@@ -1,0 +1,68 @@
+# Скомпилированные объектные файлы
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Исполняемые файлы
+*.out
+*.app
+
+# Статические библиотеки
+*.lib
+*.a
+
+# Файлы отладки и промежуточные
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.manifest
+
+# Каталоги сборки (CMake, Visual Studio, и т.д.)
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+*.vcxproj.user
+*.vcxproj.filters
+
+# Файлы IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+*.sln.docstates
+
+# Файлы автогенерации и конфигурации
+CMakeCache.txt
+CMakeFiles/
+Makefile
+config.h
+*.stamp
+
+# Файлы покрытия кода и профилирования
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Папки с зависимостями (если используется vcpkg, conan)
+vcpkg_installed/
+conaninfo.txt
+conanbuildinfo.*
+
+# Пользовательские настройки
+*.user
+*.userprefs
